@@ -1,0 +1,49 @@
+{
+  "broker": "sim",
+  "starting_cash_usd": 10000,
+  "watchlist": ["KO", "PG", "JNJ", "MSFT", "GOOGL", "AAPL", "COST", "V", "NVDA", "MA"],
+  "benchmark": "SPY",
+
+  "scout": {
+    "enabled": false,
+    "lens": "quality",
+    "max_candidates": 5,
+    "every_days": 7
+  },
+
+  "refresh_hours": {
+    "judge": 168,
+    "mind_reader": 24,
+    "sniper": 24
+  },
+
+  "strategy": {
+    "min_score": 65,
+    "allow_low_confidence": false,
+    "growth_margin": 0.02,
+    "min_zone_score": 50,
+    "ma200_band": 0.03,
+    "exit_score": 50,
+    "stop_loss_pct": 0.12,
+    "trailing_stop_pct": 0.20,
+    "take_profit_pct": null,
+    "min_hold_days": 5
+  },
+
+  "risk": {
+    "max_positions": 8,
+    "max_position_pct": 0.12,
+    "min_cash_reserve_pct": 0.05,
+    "max_orders_per_day": 6,
+    "max_daily_loss_pct": 0.03,
+    "max_drawdown_pct": 0.20,
+    "min_order_usd": 100
+  },
+
+  "costs": {
+    "commission_usd": 0.0,
+    "slippage_bps": 5
+  },
+
+  "fx_fallback_usd_czk": 22.0
+}

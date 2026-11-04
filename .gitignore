@@ -1,0 +1,7 @@
+.investor-skills/
+.investor-home/
+investor/
+config.json
+__pycache__/
+*.pyc
+STOP
